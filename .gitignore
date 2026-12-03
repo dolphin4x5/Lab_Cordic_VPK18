@@ -1,0 +1,12 @@
+db/
+incremental_db/
+work/
+__pycache__/
+*.rpt
+*.summary
+*.qws
+*.done
+*.pin
+*.sof
+*.wlf
+transcript

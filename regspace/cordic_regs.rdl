@@ -1,0 +1,60 @@
+addrmap cordic_regs {
+  // The table gives Avalon-MM word addresses. SystemRDL offsets are bytes.
+  default regwidth = 8;
+
+  reg {
+    regwidth = 32;
+    field { sw = r; hw = w; } value[31:0];
+  } version @ (0x00 * 4);
+
+  reg {
+    desc = "Write 1 to start processing the loaded words or 2 to reset.";
+    field { sw = rw; hw = r; singlepulse; } start[0:0] = 0;
+    field { sw = rw; hw = r; singlepulse; } reset_core[1:1] = 0;
+  } control @ (0x04 * 4);
+
+  reg {
+    desc = "4: ready, 2: busy, 1: done.";
+    field { sw = r; hw = w; } value[2:0];
+  } status @ (0x08 * 4);
+
+  reg {
+    // SystemRDL requires a power-of-two container width. Only 17 bits are stored.
+    regwidth = 32;
+    desc = "Bit 16 selects cosine (1) or sine (0). Bits 15:0 hold the Q2.14 angle in units of pi.";
+    field { sw = rw; hw = r; } value[16:0] = 0;
+  } input_memory_data @ (0x12 * 4);
+
+  reg {
+    desc = "Write 2 to store the input word or 1 to move the next FIFO result into OUTPUT_MEMORY_DATA.";
+    field { sw = rw; hw = r; singlepulse; } read_word[0:0] = 0;
+    field { sw = rw; hw = r; singlepulse; } write_word[1:1] = 0;
+  } memory_control @ (0x16 * 4);
+
+  reg {
+    regwidth = 16;
+    desc = "Last result retrieved from the FIFO in Q2.14.";
+    field { sw = r; hw = w; } value[15:0];
+  } output_memory_data @ (0x20 * 4);
+
+  reg {
+    desc = "Requested iteration count, from 4 to 16. Sampled on Start.";
+    field { sw = rw; hw = r; } value[4:0] = 16;
+  } num_iterations @ (0x24 * 4);
+
+  field error_flag {
+    sw = rw;
+    hw = na;
+    hwset;
+    onwrite = woclr;
+    precedence = hw;
+  };
+
+  reg {
+    desc = "Sticky error flags. Write 1 to clear an individual bit.";
+    error_flag invalid_command[0:0] = 0;
+    error_flag invalid_state[1:1] = 0;
+    error_flag bad_iterations[2:2] = 0;
+    error_flag input_full[3:3] = 0;
+  } error_flags @ (0x28 * 4);
+};
