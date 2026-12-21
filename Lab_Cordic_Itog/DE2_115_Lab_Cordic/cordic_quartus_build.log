@@ -1,0 +1,1273 @@
+Info: *******************************************************************
+Info: Running Quartus II Shell
+    Info: Version 11.0 Build 208 07/03/2011 Service Pack 1 SJ Full Version
+    Info: Copyright (C) 1991-2011 Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, Altera MegaCore Function License 
+    Info: Agreement, or other applicable license agreement, including, 
+    Info: without limitation, that your use is for the sole purpose of 
+    Info: programming logic devices manufactured by Altera and sold by 
+    Info: Altera or its authorized distributors.  Please refer to the 
+    Info: applicable agreement for further details.
+    Info: Processing started: Thu Dec 17 17:55:14 2026
+Info: Command: quartus_sh --flow compile DE2_115_Lab_Cordic
+Info: Quartus(args): compile DE2_115_Lab_Cordic
+Info: Project Name = C:/Users/Ivan/Desktop/Alekseev_VPK18/Lab_Cordic_Itog/DE2_115_Lab_Cordic/DE2_115_Lab_Cordic
+Info: Revision Name = DE2_115_Lab_Cordic
+Info: *******************************************************************
+Info: Running Quartus II Analysis & Synthesis
+    Info: Version 11.0 Build 208 07/03/2011 Service Pack 1 SJ Full Version
+    Info: Processing started: Thu Dec 17 17:55:14 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DE2_115_Lab_Cordic -c DE2_115_Lab_Cordic
+Info: Parallel compilation is enabled and will use 12 of the 12 processors detected
+Info: Found 1 design units, including 1 entities, in source file lab_cordic_nios_ii_de2_115.bdf
+    Info: Found entity 1: Lab_Cordic_NIOS_II_de2_115
+Info: Found 1 design units, including 1 entities, in source file altpll0.v
+    Info: Found entity 1: altpll0
+Info: Found 1 design units, including 1 entities, in source file lpm_counter0.v
+    Info: Found entity 1: lpm_counter0
+Info: Found 1 design units, including 1 entities, in source file code/cordic_lab3_top.sv
+    Info: Found entity 1: cordic_lab3_top
+Info: Found 1 design units, including 1 entities, in source file code/avalon_mm_intf.sv
+    Info: Found entity 1: avalon_mm_intf
+Info: Found 1 design units, including 1 entities, in source file code/cordic_fifo.sv
+    Info: Found entity 1: cordic_fifo
+Info: Found 1 design units, including 1 entities, in source file code/cordic_pipeline.sv
+    Info: Found entity 1: cordic_pipeline
+Info: Found 1 design units, including 0 entities, in source file code/reg_pkg.sv
+    Info: Found design unit 1: reg_pkg (SystemVerilog)
+Info: Found 1 design units, including 1 entities, in source file code/cordic_regs.sv
+    Info: Found entity 1: cordic_regs
+Info: Found 1 design units, including 1 entities, in source file code/wrapper.sv
+    Info: Found entity 1: wrapper
+Info: Found 1 design units, including 1 entities, in source file code/cordic_control.sv
+    Info: Found entity 1: cordic_control
+Info: Found 1 design units, including 1 entities, in source file code/cordic_iteration.sv
+    Info: Found entity 1: cordic_iteration
+Info: Found 1 design units, including 1 entities, in source file code/cordic_ram.sv
+    Info: Found entity 1: cordic_ram
+Info: Found 1 design units, including 1 entities, in source file cordic_lab3_top_0.v
+    Info: Found entity 1: cordic_lab3_top_0
+Info: Elaborating entity "Lab_Cordic_NIOS_II_de2_115" for the top level hierarchy
+Warning: Not all bits in bus "LEDR[10..0]" are used
+Warning: Converted elements in bus name "LEDR" using legacy naming rules. Make any assignments on the new names, not on the original names.
+    Warning: Converted element name(s) from "LEDR[1]" to "LEDR1"
+    Warning: Converted element name(s) from "LEDR[2]" to "LEDR2"
+    Warning: Converted element name(s) from "LEDR[3]" to "LEDR3"
+    Warning: Converted element name(s) from "LEDR[4]" to "LEDR4"
+    Warning: Converted element name(s) from "LEDR[5]" to "LEDR5"
+    Warning: Converted element name(s) from "LEDR[6]" to "LEDR6"
+    Warning: Converted element name(s) from "LEDR[7]" to "LEDR7"
+    Warning: Converted element name(s) from "LEDR[10]" to "LEDR10"
+    Warning: Converted element name(s) from "LEDR[0]" to "LEDR0"
+Warning: Primitive "VCC" of instance "inst32" not used
+Info: Elaborating entity "lpm_counter0" for hierarchy "lpm_counter0:inst1"
+Info: Elaborating entity "lpm_counter" for hierarchy "lpm_counter0:inst1|lpm_counter:LPM_COUNTER_component"
+Info: Elaborated megafunction instantiation "lpm_counter0:inst1|lpm_counter:LPM_COUNTER_component"
+Info: Instantiated megafunction "lpm_counter0:inst1|lpm_counter:LPM_COUNTER_component" with the following parameter:
+    Info: Parameter "lpm_direction" = "UP"
+    Info: Parameter "lpm_port_updown" = "PORT_UNUSED"
+    Info: Parameter "lpm_type" = "LPM_COUNTER"
+    Info: Parameter "lpm_width" = "25"
+Info: Found 1 design units, including 1 entities, in source file db/cntr_v8i.tdf
+    Info: Found entity 1: cntr_v8i
+Info: Elaborating entity "cntr_v8i" for hierarchy "lpm_counter0:inst1|lpm_counter:LPM_COUNTER_component|cntr_v8i:auto_generated"
+Info: Elaborating entity "altpll0" for hierarchy "altpll0:inst"
+Info: Elaborating entity "altpll" for hierarchy "altpll0:inst|altpll:altpll_component"
+Info: Elaborated megafunction instantiation "altpll0:inst|altpll:altpll_component"
+Info: Instantiated megafunction "altpll0:inst|altpll:altpll_component" with the following parameter:
+    Info: Parameter "bandwidth_type" = "AUTO"
+    Info: Parameter "clk0_divide_by" = "1"
+    Info: Parameter "clk0_duty_cycle" = "50"
+    Info: Parameter "clk0_multiply_by" = "1"
+    Info: Parameter "clk0_phase_shift" = "0"
+    Info: Parameter "clk1_divide_by" = "1"
+    Info: Parameter "clk1_duty_cycle" = "50"
+    Info: Parameter "clk1_multiply_by" = "4"
+    Info: Parameter "clk1_phase_shift" = "0"
+    Info: Parameter "compensate_clock" = "CLK0"
+    Info: Parameter "inclk0_input_frequency" = "20000"
+    Info: Parameter "intended_device_family" = "Cyclone IV E"
+    Info: Parameter "lpm_hint" = "CBX_MODULE_PREFIX=altpll0"
+    Info: Parameter "lpm_type" = "altpll"
+    Info: Parameter "operation_mode" = "NORMAL"
+    Info: Parameter "pll_type" = "AUTO"
+    Info: Parameter "port_activeclock" = "PORT_UNUSED"
+    Info: Parameter "port_areset" = "PORT_USED"
+    Info: Parameter "port_clkbad0" = "PORT_UNUSED"
+    Info: Parameter "port_clkbad1" = "PORT_UNUSED"
+    Info: Parameter "port_clkloss" = "PORT_UNUSED"
+    Info: Parameter "port_clkswitch" = "PORT_UNUSED"
+    Info: Parameter "port_configupdate" = "PORT_UNUSED"
+    Info: Parameter "port_fbin" = "PORT_UNUSED"
+    Info: Parameter "port_inclk0" = "PORT_USED"
+    Info: Parameter "port_inclk1" = "PORT_UNUSED"
+    Info: Parameter "port_locked" = "PORT_USED"
+    Info: Parameter "port_pfdena" = "PORT_UNUSED"
+    Info: Parameter "port_phasecounterselect" = "PORT_UNUSED"
+    Info: Parameter "port_phasedone" = "PORT_UNUSED"
+    Info: Parameter "port_phasestep" = "PORT_UNUSED"
+    Info: Parameter "port_phaseupdown" = "PORT_UNUSED"
+    Info: Parameter "port_pllena" = "PORT_UNUSED"
+    Info: Parameter "port_scanaclr" = "PORT_UNUSED"
+    Info: Parameter "port_scanclk" = "PORT_UNUSED"
+    Info: Parameter "port_scanclkena" = "PORT_UNUSED"
+    Info: Parameter "port_scandata" = "PORT_UNUSED"
+    Info: Parameter "port_scandataout" = "PORT_UNUSED"
+    Info: Parameter "port_scandone" = "PORT_UNUSED"
+    Info: Parameter "port_scanread" = "PORT_UNUSED"
+    Info: Parameter "port_scanwrite" = "PORT_UNUSED"
+    Info: Parameter "port_clk0" = "PORT_USED"
+    Info: Parameter "port_clk1" = "PORT_USED"
+    Info: Parameter "port_clk2" = "PORT_UNUSED"
+    Info: Parameter "port_clk3" = "PORT_UNUSED"
+    Info: Parameter "port_clk4" = "PORT_UNUSED"
+    Info: Parameter "port_clk5" = "PORT_UNUSED"
+    Info: Parameter "port_clkena0" = "PORT_UNUSED"
+    Info: Parameter "port_clkena1" = "PORT_UNUSED"
+    Info: Parameter "port_clkena2" = "PORT_UNUSED"
+    Info: Parameter "port_clkena3" = "PORT_UNUSED"
+    Info: Parameter "port_clkena4" = "PORT_UNUSED"
+    Info: Parameter "port_clkena5" = "PORT_UNUSED"
+    Info: Parameter "port_extclk0" = "PORT_UNUSED"
+    Info: Parameter "port_extclk1" = "PORT_UNUSED"
+    Info: Parameter "port_extclk2" = "PORT_UNUSED"
+    Info: Parameter "port_extclk3" = "PORT_UNUSED"
+    Info: Parameter "self_reset_on_loss_lock" = "OFF"
+    Info: Parameter "width_clock" = "5"
+Info: Found 1 design units, including 1 entities, in source file db/altpll0_altpll.v
+    Info: Found entity 1: altpll0_altpll
+Info: Elaborating entity "altpll0_altpll" for hierarchy "altpll0:inst|altpll:altpll_component|altpll0_altpll:auto_generated"
+Warning: Using design file lab_cordic.v, which is not specified as a design file for the current project, but contains definitions for 12 design units and 12 entities in project
+    Info: Found entity 1: Led_s1_arbitrator
+    Info: Found entity 2: rdv_fifo_for_cpu_0_data_master_to_cordic_lab3_top_0_avalon_slave_0_module
+    Info: Found entity 3: cordic_lab3_top_0_avalon_slave_0_arbitrator
+    Info: Found entity 4: cpu_0_jtag_debug_module_arbitrator
+    Info: Found entity 5: cpu_0_data_master_arbitrator
+    Info: Found entity 6: cpu_0_instruction_master_arbitrator
+    Info: Found entity 7: onchip_memory2_0_s1_arbitrator
+    Info: Found entity 8: sw_s1_arbitrator
+    Info: Found entity 9: sysid_0_control_slave_arbitrator
+    Info: Found entity 10: timer_0_s1_arbitrator
+    Info: Found entity 11: Lab_Cordic_reset_clk_0_domain_synch_module
+    Info: Found entity 12: Lab_Cordic
+Info: Elaborating entity "Lab_Cordic" for hierarchy "Lab_Cordic:inst17"
+Info: Elaborating entity "Led_s1_arbitrator" for hierarchy "Lab_Cordic:inst17|Led_s1_arbitrator:the_Led_s1"
+Warning: Using design file led.v, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: Led
+Info: Elaborating entity "Led" for hierarchy "Lab_Cordic:inst17|Led:the_Led"
+Info: Elaborating entity "cordic_lab3_top_0_avalon_slave_0_arbitrator" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0_avalon_slave_0_arbitrator:the_cordic_lab3_top_0_avalon_slave_0"
+Info: Elaborating entity "rdv_fifo_for_cpu_0_data_master_to_cordic_lab3_top_0_avalon_slave_0_module" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0_avalon_slave_0_arbitrator:the_cordic_lab3_top_0_avalon_slave_0|rdv_fifo_for_cpu_0_data_master_to_cordic_lab3_top_0_avalon_slave_0_module:rdv_fifo_for_cpu_0_data_master_to_cordic_lab3_top_0_avalon_slave_0"
+Info: Elaborating entity "cordic_lab3_top_0" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0"
+Info: Elaborating entity "cordic_lab3_top" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0"
+Info: Elaborating entity "avalon_mm_intf" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|avalon_mm_intf:avalon_if"
+Info: Elaborating entity "wrapper" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|wrapper:avalon_inst"
+Info: Elaborating entity "cordic_regs" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|wrapper:avalon_inst|cordic_regs:regs_inst"
+Info: Elaborating entity "cordic_control" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_control:control_inst"
+Info: Elaborating entity "cordic_ram" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_ram:ram_inst"
+Info: Elaborating entity "cordic_pipeline" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[0].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[1].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[2].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[3].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[4].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[5].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[6].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[7].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[8].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[9].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[10].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[11].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[12].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[13].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[14].iteration_inst"
+Info: Elaborating entity "cordic_iteration" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|cordic_iteration:gen_stages[15].iteration_inst"
+Info: Elaborating entity "cordic_fifo" for hierarchy "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_fifo:fifo_inst"
+Info: Elaborating entity "cpu_0_jtag_debug_module_arbitrator" for hierarchy "Lab_Cordic:inst17|cpu_0_jtag_debug_module_arbitrator:the_cpu_0_jtag_debug_module"
+Info: Elaborating entity "cpu_0_data_master_arbitrator" for hierarchy "Lab_Cordic:inst17|cpu_0_data_master_arbitrator:the_cpu_0_data_master"
+Info: Elaborating entity "cpu_0_instruction_master_arbitrator" for hierarchy "Lab_Cordic:inst17|cpu_0_instruction_master_arbitrator:the_cpu_0_instruction_master"
+Info: Found 25 design units, including 25 entities, in source file cpu_0.v
+    Info: Found entity 1: cpu_0_ic_data_module
+    Info: Found entity 2: cpu_0_ic_tag_module
+    Info: Found entity 3: cpu_0_bht_module
+    Info: Found entity 4: cpu_0_register_bank_a_module
+    Info: Found entity 5: cpu_0_register_bank_b_module
+    Info: Found entity 6: cpu_0_nios2_oci_debug
+    Info: Found entity 7: cpu_0_ociram_lpm_dram_bdp_component_module
+    Info: Found entity 8: cpu_0_nios2_ocimem
+    Info: Found entity 9: cpu_0_nios2_avalon_reg
+    Info: Found entity 10: cpu_0_nios2_oci_break
+    Info: Found entity 11: cpu_0_nios2_oci_xbrk
+    Info: Found entity 12: cpu_0_nios2_oci_dbrk
+    Info: Found entity 13: cpu_0_nios2_oci_itrace
+    Info: Found entity 14: cpu_0_nios2_oci_td_mode
+    Info: Found entity 15: cpu_0_nios2_oci_dtrace
+    Info: Found entity 16: cpu_0_nios2_oci_compute_tm_count
+    Info: Found entity 17: cpu_0_nios2_oci_fifowp_inc
+    Info: Found entity 18: cpu_0_nios2_oci_fifocount_inc
+    Info: Found entity 19: cpu_0_nios2_oci_fifo
+    Info: Found entity 20: cpu_0_nios2_oci_pib
+    Info: Found entity 21: cpu_0_traceram_lpm_dram_bdp_component_module
+    Info: Found entity 22: cpu_0_nios2_oci_im
+    Info: Found entity 23: cpu_0_nios2_performance_monitors
+    Info: Found entity 24: cpu_0_nios2_oci
+    Info: Found entity 25: cpu_0
+Info: Elaborating entity "cpu_0" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0"
+Warning: Using design file cpu_0_test_bench.v, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: cpu_0_test_bench
+Info: Elaborating entity "cpu_0_test_bench" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_test_bench:the_cpu_0_test_bench"
+Info: Elaborating entity "cpu_0_ic_data_module" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_ic_data_module:cpu_0_ic_data"
+Info: Elaborating entity "altsyncram" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_ic_data_module:cpu_0_ic_data|altsyncram:the_altsyncram"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_ic_data_module:cpu_0_ic_data|altsyncram:the_altsyncram"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_ic_data_module:cpu_0_ic_data|altsyncram:the_altsyncram" with the following parameter:
+    Info: Parameter "address_reg_b" = "CLOCK0"
+    Info: Parameter "maximum_depth" = "0"
+    Info: Parameter "numwords_a" = "512"
+    Info: Parameter "numwords_b" = "512"
+    Info: Parameter "operation_mode" = "DUAL_PORT"
+    Info: Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info: Parameter "ram_block_type" = "AUTO"
+    Info: Parameter "rdcontrol_reg_b" = "CLOCK0"
+    Info: Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info: Parameter "width_a" = "32"
+    Info: Parameter "width_b" = "32"
+    Info: Parameter "widthad_a" = "9"
+    Info: Parameter "widthad_b" = "9"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_udd1.tdf
+    Info: Found entity 1: altsyncram_udd1
+Info: Elaborating entity "altsyncram_udd1" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_ic_data_module:cpu_0_ic_data|altsyncram:the_altsyncram|altsyncram_udd1:auto_generated"
+Info: Elaborating entity "cpu_0_ic_tag_module" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_ic_tag_module:cpu_0_ic_tag"
+Info: Elaborating entity "altsyncram" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_ic_tag_module:cpu_0_ic_tag|altsyncram:the_altsyncram"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_ic_tag_module:cpu_0_ic_tag|altsyncram:the_altsyncram"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_ic_tag_module:cpu_0_ic_tag|altsyncram:the_altsyncram" with the following parameter:
+    Info: Parameter "address_reg_b" = "CLOCK0"
+    Info: Parameter "init_file" = "cpu_0_ic_tag_ram.mif"
+    Info: Parameter "maximum_depth" = "0"
+    Info: Parameter "numwords_a" = "64"
+    Info: Parameter "numwords_b" = "64"
+    Info: Parameter "operation_mode" = "DUAL_PORT"
+    Info: Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info: Parameter "ram_block_type" = "AUTO"
+    Info: Parameter "rdcontrol_reg_b" = "CLOCK0"
+    Info: Parameter "read_during_write_mode_mixed_ports" = "OLD_DATA"
+    Info: Parameter "width_a" = "13"
+    Info: Parameter "width_b" = "13"
+    Info: Parameter "widthad_a" = "6"
+    Info: Parameter "widthad_b" = "6"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_t6g1.tdf
+    Info: Found entity 1: altsyncram_t6g1
+Info: Elaborating entity "altsyncram_t6g1" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_ic_tag_module:cpu_0_ic_tag|altsyncram:the_altsyncram|altsyncram_t6g1:auto_generated"
+Info: Elaborating entity "cpu_0_bht_module" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_bht_module:cpu_0_bht"
+Info: Elaborating entity "altsyncram" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_bht_module:cpu_0_bht|altsyncram:the_altsyncram"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_bht_module:cpu_0_bht|altsyncram:the_altsyncram"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_bht_module:cpu_0_bht|altsyncram:the_altsyncram" with the following parameter:
+    Info: Parameter "address_reg_b" = "CLOCK0"
+    Info: Parameter "init_file" = "cpu_0_bht_ram.mif"
+    Info: Parameter "maximum_depth" = "0"
+    Info: Parameter "numwords_a" = "256"
+    Info: Parameter "numwords_b" = "256"
+    Info: Parameter "operation_mode" = "DUAL_PORT"
+    Info: Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info: Parameter "ram_block_type" = "AUTO"
+    Info: Parameter "rdcontrol_reg_b" = "CLOCK0"
+    Info: Parameter "read_during_write_mode_mixed_ports" = "OLD_DATA"
+    Info: Parameter "width_a" = "2"
+    Info: Parameter "width_b" = "2"
+    Info: Parameter "widthad_a" = "8"
+    Info: Parameter "widthad_b" = "8"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_qtf1.tdf
+    Info: Found entity 1: altsyncram_qtf1
+Info: Elaborating entity "altsyncram_qtf1" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_bht_module:cpu_0_bht|altsyncram:the_altsyncram|altsyncram_qtf1:auto_generated"
+Info: Elaborating entity "cpu_0_register_bank_a_module" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_register_bank_a_module:cpu_0_register_bank_a"
+Info: Elaborating entity "altsyncram" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_register_bank_a_module:cpu_0_register_bank_a|altsyncram:the_altsyncram"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_register_bank_a_module:cpu_0_register_bank_a|altsyncram:the_altsyncram"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_register_bank_a_module:cpu_0_register_bank_a|altsyncram:the_altsyncram" with the following parameter:
+    Info: Parameter "address_reg_b" = "CLOCK0"
+    Info: Parameter "init_file" = "cpu_0_rf_ram_a.mif"
+    Info: Parameter "maximum_depth" = "0"
+    Info: Parameter "numwords_a" = "32"
+    Info: Parameter "numwords_b" = "32"
+    Info: Parameter "operation_mode" = "DUAL_PORT"
+    Info: Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info: Parameter "ram_block_type" = "AUTO"
+    Info: Parameter "rdcontrol_reg_b" = "CLOCK0"
+    Info: Parameter "read_during_write_mode_mixed_ports" = "OLD_DATA"
+    Info: Parameter "width_a" = "32"
+    Info: Parameter "width_b" = "32"
+    Info: Parameter "widthad_a" = "5"
+    Info: Parameter "widthad_b" = "5"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_qbf1.tdf
+    Info: Found entity 1: altsyncram_qbf1
+Info: Elaborating entity "altsyncram_qbf1" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_register_bank_a_module:cpu_0_register_bank_a|altsyncram:the_altsyncram|altsyncram_qbf1:auto_generated"
+Info: Elaborating entity "cpu_0_register_bank_b_module" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_register_bank_b_module:cpu_0_register_bank_b"
+Info: Elaborating entity "altsyncram" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_register_bank_b_module:cpu_0_register_bank_b|altsyncram:the_altsyncram"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_register_bank_b_module:cpu_0_register_bank_b|altsyncram:the_altsyncram"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_register_bank_b_module:cpu_0_register_bank_b|altsyncram:the_altsyncram" with the following parameter:
+    Info: Parameter "address_reg_b" = "CLOCK0"
+    Info: Parameter "init_file" = "cpu_0_rf_ram_b.mif"
+    Info: Parameter "maximum_depth" = "0"
+    Info: Parameter "numwords_a" = "32"
+    Info: Parameter "numwords_b" = "32"
+    Info: Parameter "operation_mode" = "DUAL_PORT"
+    Info: Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info: Parameter "ram_block_type" = "AUTO"
+    Info: Parameter "rdcontrol_reg_b" = "CLOCK0"
+    Info: Parameter "read_during_write_mode_mixed_ports" = "OLD_DATA"
+    Info: Parameter "width_a" = "32"
+    Info: Parameter "width_b" = "32"
+    Info: Parameter "widthad_a" = "5"
+    Info: Parameter "widthad_b" = "5"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_rbf1.tdf
+    Info: Found entity 1: altsyncram_rbf1
+Info: Elaborating entity "altsyncram_rbf1" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_register_bank_b_module:cpu_0_register_bank_b|altsyncram:the_altsyncram|altsyncram_rbf1:auto_generated"
+Warning: Using design file cpu_0_mult_cell.v, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: cpu_0_mult_cell
+Info: Elaborating entity "cpu_0_mult_cell" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_mult_cell:the_cpu_0_mult_cell"
+Info: Elaborating entity "altmult_add" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_mult_cell:the_cpu_0_mult_cell|altmult_add:the_altmult_add_part_1"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_mult_cell:the_cpu_0_mult_cell|altmult_add:the_altmult_add_part_1"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_mult_cell:the_cpu_0_mult_cell|altmult_add:the_altmult_add_part_1" with the following parameter:
+    Info: Parameter "addnsub_multiplier_pipeline_aclr1" = "ACLR0"
+    Info: Parameter "addnsub_multiplier_pipeline_register1" = "CLOCK0"
+    Info: Parameter "addnsub_multiplier_register1" = "UNREGISTERED"
+    Info: Parameter "dedicated_multiplier_circuitry" = "YES"
+    Info: Parameter "input_register_a0" = "UNREGISTERED"
+    Info: Parameter "input_register_b0" = "UNREGISTERED"
+    Info: Parameter "input_source_a0" = "DATAA"
+    Info: Parameter "input_source_b0" = "DATAB"
+    Info: Parameter "intended_device_family" = "CYCLONEIVE"
+    Info: Parameter "lpm_type" = "altmult_add"
+    Info: Parameter "multiplier1_direction" = "ADD"
+    Info: Parameter "multiplier_aclr0" = "ACLR0"
+    Info: Parameter "multiplier_register0" = "CLOCK0"
+    Info: Parameter "number_of_multipliers" = "1"
+    Info: Parameter "output_register" = "UNREGISTERED"
+    Info: Parameter "port_addnsub1" = "PORT_UNUSED"
+    Info: Parameter "port_signa" = "PORT_UNUSED"
+    Info: Parameter "port_signb" = "PORT_UNUSED"
+    Info: Parameter "representation_a" = "UNSIGNED"
+    Info: Parameter "representation_b" = "UNSIGNED"
+    Info: Parameter "signed_pipeline_aclr_a" = "ACLR0"
+    Info: Parameter "signed_pipeline_aclr_b" = "ACLR0"
+    Info: Parameter "signed_pipeline_register_a" = "CLOCK0"
+    Info: Parameter "signed_pipeline_register_b" = "CLOCK0"
+    Info: Parameter "signed_register_a" = "UNREGISTERED"
+    Info: Parameter "signed_register_b" = "UNREGISTERED"
+    Info: Parameter "width_a" = "16"
+    Info: Parameter "width_b" = "16"
+    Info: Parameter "width_result" = "32"
+Info: Found 1 design units, including 1 entities, in source file db/mult_add_mgr2.tdf
+    Info: Found entity 1: mult_add_mgr2
+Info: Elaborating entity "mult_add_mgr2" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_mult_cell:the_cpu_0_mult_cell|altmult_add:the_altmult_add_part_1|mult_add_mgr2:auto_generated"
+Info: Found 1 design units, including 1 entities, in source file db/ded_mult_ks81.tdf
+    Info: Found entity 1: ded_mult_ks81
+Info: Elaborating entity "ded_mult_ks81" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_mult_cell:the_cpu_0_mult_cell|altmult_add:the_altmult_add_part_1|mult_add_mgr2:auto_generated|ded_mult_ks81:ded_mult1"
+Info: Found 1 design units, including 1 entities, in source file db/dffpipe_93c.tdf
+    Info: Found entity 1: dffpipe_93c
+Info: Elaborating entity "dffpipe_93c" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_mult_cell:the_cpu_0_mult_cell|altmult_add:the_altmult_add_part_1|mult_add_mgr2:auto_generated|ded_mult_ks81:ded_mult1|dffpipe_93c:pre_result"
+Info: Elaborating entity "altmult_add" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_mult_cell:the_cpu_0_mult_cell|altmult_add:the_altmult_add_part_2"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_mult_cell:the_cpu_0_mult_cell|altmult_add:the_altmult_add_part_2"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_mult_cell:the_cpu_0_mult_cell|altmult_add:the_altmult_add_part_2" with the following parameter:
+    Info: Parameter "addnsub_multiplier_pipeline_aclr1" = "ACLR0"
+    Info: Parameter "addnsub_multiplier_pipeline_register1" = "CLOCK0"
+    Info: Parameter "addnsub_multiplier_register1" = "UNREGISTERED"
+    Info: Parameter "dedicated_multiplier_circuitry" = "YES"
+    Info: Parameter "input_register_a0" = "UNREGISTERED"
+    Info: Parameter "input_register_b0" = "UNREGISTERED"
+    Info: Parameter "input_source_a0" = "DATAA"
+    Info: Parameter "input_source_b0" = "DATAB"
+    Info: Parameter "intended_device_family" = "CYCLONEIVE"
+    Info: Parameter "lpm_type" = "altmult_add"
+    Info: Parameter "multiplier1_direction" = "ADD"
+    Info: Parameter "multiplier_aclr0" = "ACLR0"
+    Info: Parameter "multiplier_register0" = "CLOCK0"
+    Info: Parameter "number_of_multipliers" = "1"
+    Info: Parameter "output_register" = "UNREGISTERED"
+    Info: Parameter "port_addnsub1" = "PORT_UNUSED"
+    Info: Parameter "port_signa" = "PORT_UNUSED"
+    Info: Parameter "port_signb" = "PORT_UNUSED"
+    Info: Parameter "representation_a" = "UNSIGNED"
+    Info: Parameter "representation_b" = "UNSIGNED"
+    Info: Parameter "signed_pipeline_aclr_a" = "ACLR0"
+    Info: Parameter "signed_pipeline_aclr_b" = "ACLR0"
+    Info: Parameter "signed_pipeline_register_a" = "CLOCK0"
+    Info: Parameter "signed_pipeline_register_b" = "CLOCK0"
+    Info: Parameter "signed_register_a" = "UNREGISTERED"
+    Info: Parameter "signed_register_b" = "UNREGISTERED"
+    Info: Parameter "width_a" = "16"
+    Info: Parameter "width_b" = "16"
+    Info: Parameter "width_result" = "16"
+Info: Found 1 design units, including 1 entities, in source file db/mult_add_ogr2.tdf
+    Info: Found entity 1: mult_add_ogr2
+Info: Elaborating entity "mult_add_ogr2" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_mult_cell:the_cpu_0_mult_cell|altmult_add:the_altmult_add_part_2|mult_add_ogr2:auto_generated"
+Info: Elaborating entity "cpu_0_nios2_oci" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci"
+Info: Elaborating entity "cpu_0_nios2_oci_debug" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_debug:the_cpu_0_nios2_oci_debug"
+Info: Elaborating entity "cpu_0_nios2_ocimem" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_ocimem:the_cpu_0_nios2_ocimem"
+Info: Elaborating entity "cpu_0_ociram_lpm_dram_bdp_component_module" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_ocimem:the_cpu_0_nios2_ocimem|cpu_0_ociram_lpm_dram_bdp_component_module:cpu_0_ociram_lpm_dram_bdp_component"
+Info: Elaborating entity "altsyncram" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_ocimem:the_cpu_0_nios2_ocimem|cpu_0_ociram_lpm_dram_bdp_component_module:cpu_0_ociram_lpm_dram_bdp_component|altsyncram:the_altsyncram"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_ocimem:the_cpu_0_nios2_ocimem|cpu_0_ociram_lpm_dram_bdp_component_module:cpu_0_ociram_lpm_dram_bdp_component|altsyncram:the_altsyncram"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_ocimem:the_cpu_0_nios2_ocimem|cpu_0_ociram_lpm_dram_bdp_component_module:cpu_0_ociram_lpm_dram_bdp_component|altsyncram:the_altsyncram" with the following parameter:
+    Info: Parameter "address_aclr_a" = "NONE"
+    Info: Parameter "address_aclr_b" = "NONE"
+    Info: Parameter "address_reg_b" = "CLOCK1"
+    Info: Parameter "indata_aclr_a" = "NONE"
+    Info: Parameter "indata_aclr_b" = "NONE"
+    Info: Parameter "init_file" = "cpu_0_ociram_default_contents.mif"
+    Info: Parameter "intended_device_family" = "CYCLONEIVE"
+    Info: Parameter "lpm_type" = "altsyncram"
+    Info: Parameter "numwords_a" = "256"
+    Info: Parameter "numwords_b" = "256"
+    Info: Parameter "operation_mode" = "BIDIR_DUAL_PORT"
+    Info: Parameter "outdata_aclr_a" = "NONE"
+    Info: Parameter "outdata_aclr_b" = "NONE"
+    Info: Parameter "outdata_reg_a" = "UNREGISTERED"
+    Info: Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info: Parameter "ram_block_type" = "AUTO"
+    Info: Parameter "read_during_write_mode_mixed_ports" = "OLD_DATA"
+    Info: Parameter "width_a" = "32"
+    Info: Parameter "width_b" = "32"
+    Info: Parameter "width_byteena_a" = "4"
+    Info: Parameter "widthad_a" = "8"
+    Info: Parameter "widthad_b" = "8"
+    Info: Parameter "wrcontrol_aclr_a" = "NONE"
+    Info: Parameter "wrcontrol_aclr_b" = "NONE"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_u972.tdf
+    Info: Found entity 1: altsyncram_u972
+Info: Elaborating entity "altsyncram_u972" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_ocimem:the_cpu_0_nios2_ocimem|cpu_0_ociram_lpm_dram_bdp_component_module:cpu_0_ociram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_u972:auto_generated"
+Info: Elaborating entity "cpu_0_nios2_avalon_reg" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_avalon_reg:the_cpu_0_nios2_avalon_reg"
+Info: Elaborating entity "cpu_0_nios2_oci_break" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_break:the_cpu_0_nios2_oci_break"
+Info: Elaborating entity "cpu_0_nios2_oci_xbrk" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_xbrk:the_cpu_0_nios2_oci_xbrk"
+Info: Elaborating entity "cpu_0_nios2_oci_dbrk" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_dbrk:the_cpu_0_nios2_oci_dbrk"
+Info: Elaborating entity "cpu_0_nios2_oci_itrace" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace"
+Info: Elaborating entity "cpu_0_nios2_oci_dtrace" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_dtrace:the_cpu_0_nios2_oci_dtrace"
+Info: Elaborating entity "cpu_0_nios2_oci_td_mode" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_dtrace:the_cpu_0_nios2_oci_dtrace|cpu_0_nios2_oci_td_mode:cpu_0_nios2_oci_trc_ctrl_td_mode"
+Info: Elaborating entity "cpu_0_nios2_oci_fifo" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_fifo:the_cpu_0_nios2_oci_fifo"
+Info: Elaborating entity "cpu_0_nios2_oci_compute_tm_count" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_fifo:the_cpu_0_nios2_oci_fifo|cpu_0_nios2_oci_compute_tm_count:cpu_0_nios2_oci_compute_tm_count_tm_count"
+Info: Elaborating entity "cpu_0_nios2_oci_fifowp_inc" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_fifo:the_cpu_0_nios2_oci_fifo|cpu_0_nios2_oci_fifowp_inc:cpu_0_nios2_oci_fifowp_inc_fifowp"
+Info: Elaborating entity "cpu_0_nios2_oci_fifocount_inc" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_fifo:the_cpu_0_nios2_oci_fifo|cpu_0_nios2_oci_fifocount_inc:cpu_0_nios2_oci_fifocount_inc_fifocount"
+Warning: Using design file cpu_0_oci_test_bench.v, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: cpu_0_oci_test_bench
+Info: Elaborating entity "cpu_0_oci_test_bench" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_fifo:the_cpu_0_nios2_oci_fifo|cpu_0_oci_test_bench:the_cpu_0_oci_test_bench"
+Info: Elaborating entity "cpu_0_nios2_oci_pib" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_pib:the_cpu_0_nios2_oci_pib"
+Info: Elaborating entity "cpu_0_nios2_oci_im" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im"
+Info: Elaborating entity "cpu_0_traceram_lpm_dram_bdp_component_module" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component"
+Info: Elaborating entity "altsyncram" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram" with the following parameter:
+    Info: Parameter "address_aclr_a" = "NONE"
+    Info: Parameter "address_aclr_b" = "NONE"
+    Info: Parameter "address_reg_b" = "CLOCK1"
+    Info: Parameter "indata_aclr_a" = "NONE"
+    Info: Parameter "indata_aclr_b" = "NONE"
+    Info: Parameter "init_file" = "UNUSED"
+    Info: Parameter "intended_device_family" = "CYCLONEIVE"
+    Info: Parameter "lpm_type" = "altsyncram"
+    Info: Parameter "numwords_a" = "128"
+    Info: Parameter "numwords_b" = "128"
+    Info: Parameter "operation_mode" = "BIDIR_DUAL_PORT"
+    Info: Parameter "outdata_aclr_a" = "NONE"
+    Info: Parameter "outdata_aclr_b" = "NONE"
+    Info: Parameter "outdata_reg_a" = "UNREGISTERED"
+    Info: Parameter "outdata_reg_b" = "UNREGISTERED"
+    Info: Parameter "ram_block_type" = "AUTO"
+    Info: Parameter "read_during_write_mode_mixed_ports" = "OLD_DATA"
+    Info: Parameter "width_a" = "36"
+    Info: Parameter "width_b" = "36"
+    Info: Parameter "widthad_a" = "7"
+    Info: Parameter "widthad_b" = "7"
+    Info: Parameter "wrcontrol_aclr_a" = "NONE"
+    Info: Parameter "wrcontrol_aclr_b" = "NONE"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_0a02.tdf
+    Info: Found entity 1: altsyncram_0a02
+Info: Elaborating entity "altsyncram_0a02" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated"
+Warning: Using design file cpu_0_jtag_debug_module_wrapper.v, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: cpu_0_jtag_debug_module_wrapper
+Info: Elaborating entity "cpu_0_jtag_debug_module_wrapper" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper"
+Warning: Using design file cpu_0_jtag_debug_module_tck.v, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: cpu_0_jtag_debug_module_tck
+Info: Elaborating entity "cpu_0_jtag_debug_module_tck" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|cpu_0_jtag_debug_module_tck:the_cpu_0_jtag_debug_module_tck"
+Info: Elaborating entity "altera_std_synchronizer" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|cpu_0_jtag_debug_module_tck:the_cpu_0_jtag_debug_module_tck|altera_std_synchronizer:the_altera_std_synchronizer"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|cpu_0_jtag_debug_module_tck:the_cpu_0_jtag_debug_module_tck|altera_std_synchronizer:the_altera_std_synchronizer"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|cpu_0_jtag_debug_module_tck:the_cpu_0_jtag_debug_module_tck|altera_std_synchronizer:the_altera_std_synchronizer" with the following parameter:
+    Info: Parameter "depth" = "2"
+Warning: Using design file cpu_0_jtag_debug_module_sysclk.v, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: cpu_0_jtag_debug_module_sysclk
+Info: Elaborating entity "cpu_0_jtag_debug_module_sysclk" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|cpu_0_jtag_debug_module_sysclk:the_cpu_0_jtag_debug_module_sysclk"
+Info: Elaborating entity "sld_virtual_jtag_basic" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|sld_virtual_jtag_basic:cpu_0_jtag_debug_module_phy"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|sld_virtual_jtag_basic:cpu_0_jtag_debug_module_phy"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|sld_virtual_jtag_basic:cpu_0_jtag_debug_module_phy" with the following parameter:
+    Info: Parameter "sld_auto_instance_index" = "YES"
+    Info: Parameter "sld_instance_index" = "0"
+    Info: Parameter "sld_ir_width" = "2"
+    Info: Parameter "sld_mfg_id" = "70"
+    Info: Parameter "sld_sim_action" = ""
+    Info: Parameter "sld_sim_n_scan" = "0"
+    Info: Parameter "sld_sim_total_length" = "0"
+    Info: Parameter "sld_type_id" = "34"
+    Info: Parameter "sld_version" = "3"
+Info: Elaborating entity "sld_virtual_jtag_impl" for hierarchy "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|sld_virtual_jtag_basic:cpu_0_jtag_debug_module_phy|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|sld_virtual_jtag_basic:cpu_0_jtag_debug_module_phy|sld_virtual_jtag_impl:sld_virtual_jtag_impl_inst", which is child of megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|sld_virtual_jtag_basic:cpu_0_jtag_debug_module_phy"
+Info: Elaborating entity "onchip_memory2_0_s1_arbitrator" for hierarchy "Lab_Cordic:inst17|onchip_memory2_0_s1_arbitrator:the_onchip_memory2_0_s1"
+Warning: Using design file onchip_memory2_0.v, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: onchip_memory2_0
+Info: Elaborating entity "onchip_memory2_0" for hierarchy "Lab_Cordic:inst17|onchip_memory2_0:the_onchip_memory2_0"
+Info: Elaborating entity "altsyncram" for hierarchy "Lab_Cordic:inst17|onchip_memory2_0:the_onchip_memory2_0|altsyncram:the_altsyncram"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|onchip_memory2_0:the_onchip_memory2_0|altsyncram:the_altsyncram"
+Info: Instantiated megafunction "Lab_Cordic:inst17|onchip_memory2_0:the_onchip_memory2_0|altsyncram:the_altsyncram" with the following parameter:
+    Info: Parameter "byte_size" = "8"
+    Info: Parameter "init_file" = "onchip_memory2_0.hex"
+    Info: Parameter "lpm_type" = "altsyncram"
+    Info: Parameter "maximum_depth" = "8192"
+    Info: Parameter "numwords_a" = "8192"
+    Info: Parameter "operation_mode" = "SINGLE_PORT"
+    Info: Parameter "outdata_reg_a" = "UNREGISTERED"
+    Info: Parameter "ram_block_type" = "AUTO"
+    Info: Parameter "read_during_write_mode_mixed_ports" = "DONT_CARE"
+    Info: Parameter "width_a" = "32"
+    Info: Parameter "width_byteena_a" = "4"
+    Info: Parameter "widthad_a" = "13"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_u8c1.tdf
+    Info: Found entity 1: altsyncram_u8c1
+Info: Elaborating entity "altsyncram_u8c1" for hierarchy "Lab_Cordic:inst17|onchip_memory2_0:the_onchip_memory2_0|altsyncram:the_altsyncram|altsyncram_u8c1:auto_generated"
+Info: Elaborating entity "sw_s1_arbitrator" for hierarchy "Lab_Cordic:inst17|sw_s1_arbitrator:the_sw_s1"
+Warning: Using design file sw.v, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: sw
+Info: Elaborating entity "sw" for hierarchy "Lab_Cordic:inst17|sw:the_sw"
+Info: Elaborating entity "sysid_0_control_slave_arbitrator" for hierarchy "Lab_Cordic:inst17|sysid_0_control_slave_arbitrator:the_sysid_0_control_slave"
+Warning: Using design file sysid_0.v, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: sysid_0
+Info: Elaborating entity "sysid_0" for hierarchy "Lab_Cordic:inst17|sysid_0:the_sysid_0"
+Info: Elaborating entity "timer_0_s1_arbitrator" for hierarchy "Lab_Cordic:inst17|timer_0_s1_arbitrator:the_timer_0_s1"
+Warning: Using design file timer_0.v, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info: Found entity 1: timer_0
+Info: Elaborating entity "timer_0" for hierarchy "Lab_Cordic:inst17|timer_0:the_timer_0"
+Info: Elaborating entity "Lab_Cordic_reset_clk_0_domain_synch_module" for hierarchy "Lab_Cordic:inst17|Lab_Cordic_reset_clk_0_domain_synch_module:Lab_Cordic_reset_clk_0_domain_synch"
+Warning: Synthesized away the following node(s):
+    Warning: Synthesized away the following RAM node(s):
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[0]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[1]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[2]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[3]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[4]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[5]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[6]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[7]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[8]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[9]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[10]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[11]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[12]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[13]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[14]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[15]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[16]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[17]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[18]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[19]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[20]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[21]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[22]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[23]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[24]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[25]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[26]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[27]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[28]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[29]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[30]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[31]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[32]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[33]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[34]"
+        Warning (14320): Synthesized away node "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|cpu_0_traceram_lpm_dram_bdp_component_module:cpu_0_traceram_lpm_dram_bdp_component|altsyncram:the_altsyncram|altsyncram_0a02:auto_generated|q_a[35]"
+Warning: Inferred RAM node "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_fifo:fifo_inst|mem_rtl_0" from synchronous design logic.  Pass-through logic has been added to match the read-during-write behavior of the original design.
+Warning: Inferred RAM node "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_ram:ram_inst|mem_rtl_0" from synchronous design logic.  Pass-through logic has been added to match the read-during-write behavior of the original design.
+Info: Inferred 3 megafunctions from design logic
+    Info: Inferred altsyncram megafunction from the following design logic: "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_fifo:fifo_inst|mem_rtl_0" 
+        Info: Parameter OPERATION_MODE set to DUAL_PORT
+        Info: Parameter WIDTH_A set to 16
+        Info: Parameter WIDTHAD_A set to 5
+        Info: Parameter NUMWORDS_A set to 32
+        Info: Parameter WIDTH_B set to 16
+        Info: Parameter WIDTHAD_B set to 5
+        Info: Parameter NUMWORDS_B set to 32
+        Info: Parameter ADDRESS_ACLR_A set to NONE
+        Info: Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info: Parameter ADDRESS_ACLR_B set to NONE
+        Info: Parameter OUTDATA_ACLR_B set to NONE
+        Info: Parameter ADDRESS_REG_B set to CLOCK0
+        Info: Parameter INDATA_ACLR_A set to NONE
+        Info: Parameter WRCONTROL_ACLR_A set to NONE
+    Info: Inferred altsyncram megafunction from the following design logic: "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_ram:ram_inst|mem_rtl_0" 
+        Info: Parameter OPERATION_MODE set to DUAL_PORT
+        Info: Parameter WIDTH_A set to 16
+        Info: Parameter WIDTHAD_A set to 5
+        Info: Parameter NUMWORDS_A set to 24
+        Info: Parameter WIDTH_B set to 16
+        Info: Parameter WIDTHAD_B set to 5
+        Info: Parameter NUMWORDS_B set to 24
+        Info: Parameter ADDRESS_ACLR_A set to NONE
+        Info: Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info: Parameter ADDRESS_ACLR_B set to NONE
+        Info: Parameter OUTDATA_ACLR_B set to NONE
+        Info: Parameter ADDRESS_REG_B set to CLOCK0
+        Info: Parameter INDATA_ACLR_A set to NONE
+        Info: Parameter WRCONTROL_ACLR_A set to NONE
+        Info: Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info: Inferred altshift_taps megafunction from the following design logic: "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|quad_pipe_rtl_0"
+        Info: Parameter NUMBER_OF_TAPS set to 1
+        Info: Parameter TAP_DISTANCE set to 17
+        Info: Parameter WIDTH set to 3
+Info: Inferred 1 megafunctions from design logic
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "Lab_Cordic:inst17|cpu_0:the_cpu_0|Add10"
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_fifo:fifo_inst|altsyncram:mem_rtl_0"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_fifo:fifo_inst|altsyncram:mem_rtl_0" with the following parameter:
+    Info: Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info: Parameter "WIDTH_A" = "16"
+    Info: Parameter "WIDTHAD_A" = "5"
+    Info: Parameter "NUMWORDS_A" = "32"
+    Info: Parameter "WIDTH_B" = "16"
+    Info: Parameter "WIDTHAD_B" = "5"
+    Info: Parameter "NUMWORDS_B" = "32"
+    Info: Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info: Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info: Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info: Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info: Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info: Parameter "INDATA_ACLR_A" = "NONE"
+    Info: Parameter "WRCONTROL_ACLR_A" = "NONE"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_qcc1.tdf
+    Info: Found entity 1: altsyncram_qcc1
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_ram:ram_inst|altsyncram:mem_rtl_0"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_ram:ram_inst|altsyncram:mem_rtl_0" with the following parameter:
+    Info: Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info: Parameter "WIDTH_A" = "16"
+    Info: Parameter "WIDTHAD_A" = "5"
+    Info: Parameter "NUMWORDS_A" = "24"
+    Info: Parameter "WIDTH_B" = "16"
+    Info: Parameter "WIDTHAD_B" = "5"
+    Info: Parameter "NUMWORDS_B" = "24"
+    Info: Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info: Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info: Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info: Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info: Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info: Parameter "INDATA_ACLR_A" = "NONE"
+    Info: Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info: Parameter "READ_DURING_WRITE_MODE_MIXED_PORTS" = "OLD_DATA"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_ksg1.tdf
+    Info: Found entity 1: altsyncram_ksg1
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|altshift_taps:quad_pipe_rtl_0"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|altshift_taps:quad_pipe_rtl_0" with the following parameter:
+    Info: Parameter "NUMBER_OF_TAPS" = "1"
+    Info: Parameter "TAP_DISTANCE" = "17"
+    Info: Parameter "WIDTH" = "3"
+Info: Found 1 design units, including 1 entities, in source file db/shift_taps_d6m.tdf
+    Info: Found entity 1: shift_taps_d6m
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_4e81.tdf
+    Info: Found entity 1: altsyncram_4e81
+Info: Found 1 design units, including 1 entities, in source file db/cntr_rqf.tdf
+    Info: Found entity 1: cntr_rqf
+Info: Found 1 design units, including 1 entities, in source file db/cmpr_qgc.tdf
+    Info: Found entity 1: cmpr_qgc
+Info: Elaborated megafunction instantiation "Lab_Cordic:inst17|cpu_0:the_cpu_0|lpm_add_sub:Add10"
+Info: Instantiated megafunction "Lab_Cordic:inst17|cpu_0:the_cpu_0|lpm_add_sub:Add10" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "33"
+    Info: Parameter "LPM_DIRECTION" = "DEFAULT"
+    Info: Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info: Parameter "ONE_INPUT_IS_CONSTANT" = "NO"
+Info: Found 1 design units, including 1 entities, in source file db/add_sub_qvi.tdf
+    Info: Found entity 1: add_sub_qvi
+Info: Registers with preset signals will power-up high
+Info: DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
+Warning: TRI or OPNDRN buffers permanently disabled
+    Warning: Node "inst27"
+Info: Timing-Driven Synthesis is running on partition "Top"
+Info: 74 registers lost all their fanouts during netlist optimizations. The first 74 are displayed below.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[0]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[1]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[2]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[3]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[4]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[5]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[6]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[7]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[8]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[9]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[10]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[11]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[12]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[13]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[14]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[15]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[16]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[17]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[18]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[19]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[20]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[21]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[22]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[23]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[24]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[25]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[26]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[27]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[28]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[29]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[30]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[31]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[34]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[33]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[32]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_itrace:the_cpu_0_nios2_oci_itrace|itm[35]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[0]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[16]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[15]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[14]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[13]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[12]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[11]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[10]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[9]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[8]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[7]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[6]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[5]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[4]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[3]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[2]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_im:the_cpu_0_nios2_oci_im|trc_jtag_addr[1]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|onchip_memory2_0_s1_arbitrator:the_onchip_memory2_0_s1|onchip_memory2_0_s1_arb_share_counter" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|onchip_memory2_0_s1_arbitrator:the_onchip_memory2_0_s1|last_cycle_cpu_0_instruction_master_granted_slave_onchip_memory2_0_s1" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|onchip_memory2_0_s1_arbitrator:the_onchip_memory2_0_s1|last_cycle_cpu_0_data_master_granted_slave_onchip_memory2_0_s1" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|onchip_memory2_0_s1_arbitrator:the_onchip_memory2_0_s1|onchip_memory2_0_s1_saved_chosen_master_vector[1]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|onchip_memory2_0_s1_arbitrator:the_onchip_memory2_0_s1|onchip_memory2_0_s1_reg_firsttransfer" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0_jtag_debug_module_arbitrator:the_cpu_0_jtag_debug_module|cpu_0_jtag_debug_module_arb_share_counter" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0_jtag_debug_module_arbitrator:the_cpu_0_jtag_debug_module|last_cycle_cpu_0_instruction_master_granted_slave_cpu_0_jtag_debug_module" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0_jtag_debug_module_arbitrator:the_cpu_0_jtag_debug_module|last_cycle_cpu_0_data_master_granted_slave_cpu_0_jtag_debug_module" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0_jtag_debug_module_arbitrator:the_cpu_0_jtag_debug_module|cpu_0_jtag_debug_module_saved_chosen_master_vector[1]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0_jtag_debug_module_arbitrator:the_cpu_0_jtag_debug_module|cpu_0_jtag_debug_module_reg_firsttransfer" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|iter_pipe[15][0]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|iter_pipe[15][1]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|iter_pipe[15][2]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_pipeline:cordic_inst|iter_pipe[15][3]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|onchip_memory2_0_s1_arbitrator:the_onchip_memory2_0_s1|onchip_memory2_0_s1_saved_chosen_master_vector[0]" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|cpu_0_jtag_debug_module_tck:the_cpu_0_jtag_debug_module_tck|DRsize~3" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|cpu_0_jtag_debug_module_tck:the_cpu_0_jtag_debug_module_tck|DRsize~4" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|cpu_0_jtag_debug_module_tck:the_cpu_0_jtag_debug_module_tck|DRsize~5" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_control:control_inst|state~4" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_control:control_inst|state~5" lost all its fanouts during netlist optimizations.
+    Info: Register "Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|cpu_0_jtag_debug_module_tck:the_cpu_0_jtag_debug_module_tck|DRsize.101" lost all its fanouts during netlist optimizations.
+Info: Found the following redundant logic cells in design
+    Info (17048): Logic cell "inst2"
+    Info (17048): Logic cell "inst21"
+    Info (17048): Logic cell "inst14"
+    Info (17048): Logic cell "inst13"
+    Info (17048): Logic cell "inst12"
+    Info (17048): Logic cell "inst11"
+    Info (17048): Logic cell "inst10"
+    Info (17048): Logic cell "inst6"
+    Info (17048): Logic cell "inst35"
+    Info (17048): Logic cell "inst36"
+    Info (17048): Logic cell "inst37"
+    Info (17048): Logic cell "inst39"
+    Info (17048): Logic cell "inst40"
+    Info (17048): Logic cell "inst34"
+Warning: Ignored assignments for entity "DE2_115_Lab_Cordic" -- entity does not exist in design
+    Warning: Assignment for entity set_global_assignment -name LL_ROOT_REGION ON -entity DE2_115_Lab_Cordic -section_id "Root Region" was ignored
+    Warning: Assignment for entity set_global_assignment -name LL_MEMBER_STATE LOCKED -entity DE2_115_Lab_Cordic -section_id "Root Region" was ignored
+Info: Generated suppressed messages file C:/Users/Ivan/Desktop/Alekseev_VPK18/Lab_Cordic_Itog/DE2_115_Lab_Cordic/DE2_115_Lab_Cordic.map.smsg
+Info: Generating hard_block partition "hard_block:auto_generated_inst"
+    Info: Adding node "altpll0:inst|altpll:altpll_component|altpll0_altpll:auto_generated|pll1"
+Info: Implemented 4579 device resources after synthesis - the final resource count might be different
+    Info: Implemented 6 input pins
+    Info: Implemented 18 output pins
+    Info: Implemented 4339 logic cells
+    Info: Implemented 210 RAM segments
+    Info: Implemented 1 PLLs
+    Info: Implemented 4 DSP elements
+Info: Quartus II Analysis & Synthesis was successful. 0 errors, 69 warnings
+    Info: Peak virtual memory: 364 megabytes
+    Info: Processing ended: Thu Dec 17 17:55:26 2026
+    Info: Elapsed time: 00:00:12
+    Info: Total CPU time (on all processors): 00:00:12
+Info: *******************************************************************
+Info: Running Quartus II Fitter
+    Info: Version 11.0 Build 208 07/03/2011 Service Pack 1 SJ Full Version
+    Info: Processing started: Thu Dec 17 17:55:27 2026
+Info: Command: quartus_fit --read_settings_files=off --write_settings_files=off DE2_115_Lab_Cordic -c DE2_115_Lab_Cordic
+Info: Parallel compilation is enabled and will use 12 of the 12 processors detected
+Info: Selected device EP4CE115F29C7 for design "DE2_115_Lab_Cordic"
+Info: High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info: Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info: Implemented PLL "altpll0:inst|altpll:altpll_component|altpll0_altpll:auto_generated|pll1" as Cyclone IV E PLL type
+    Info: Implementing clock multiplication of 1, clock division of 1, and phase shift of 0 degrees (0 ps) for altpll0:inst|altpll:altpll_component|altpll0_altpll:auto_generated|wire_pll1_clk[0] port
+    Info: Implementing clock multiplication of 4, clock division of 1, and phase shift of 0 degrees (0 ps) for inst3 port
+Info: Fitter is performing an Auto Fit compilation, which may decrease Fitter effort to reduce compilation time
+Info: Device migration not selected. If you intend to use device migration later, you may need to change the pin assignments as they may be incompatible with other devices
+    Info: Device EP4CE40F29C7 is compatible
+    Info: Device EP4CE40F29I7 is compatible
+    Info: Device EP4CE30F29C7 is compatible
+    Info: Device EP4CE30F29I7 is compatible
+    Info: Device EP4CE55F29C7 is compatible
+    Info: Device EP4CE55F29I7 is compatible
+    Info: Device EP4CE75F29C7 is compatible
+    Info: Device EP4CE75F29I7 is compatible
+    Info: Device EP4CE115F29I7 is compatible
+Info: Fitter converted 5 user pins into dedicated programming pins
+    Info: Pin ~ALTERA_ASDO_DATA1~ is reserved at location F4
+    Info: Pin ~ALTERA_FLASH_nCE_nCSO~ is reserved at location E2
+    Info: Pin ~ALTERA_DCLK~ is reserved at location P3
+    Info: Pin ~ALTERA_DATA0~ is reserved at location N7
+    Info: Pin ~ALTERA_nCEO~ is reserved at location P28
+Warning: Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details
+Info: Design uses memory blocks. Violating setup or hold times of memory block address registers for either read or write operations could cause memory contents to be corrupted. Make sure that all memory block address registers meet the setup and hold time requirements.
+Critical Warning: No exact pin location assignment(s) for 9 pins of 20 total pins
+    Info: Pin LEDR1 not assigned to an exact location on the device
+    Info: Pin LEDR2 not assigned to an exact location on the device
+    Info: Pin LEDR3 not assigned to an exact location on the device
+    Info: Pin LEDR4 not assigned to an exact location on the device
+    Info: Pin LEDR5 not assigned to an exact location on the device
+    Info: Pin LEDR6 not assigned to an exact location on the device
+    Info: Pin LEDR7 not assigned to an exact location on the device
+    Info: Pin LEDR10 not assigned to an exact location on the device
+    Info: Pin LEDR0 not assigned to an exact location on the device
+Info: Timing-driven compilation is using the TimeQuest Timing Analyzer
+Info: Evaluating HDL-embedded SDC commands
+    Info: Entity altera_std_synchronizer
+        Info: set_false_path -to [get_keepers {*altera_std_synchronizer:*|din_s1}]
+    Info: Entity sld_hub
+        Info: create_clock -period 10MHz -name altera_reserved_tck [get_ports {altera_reserved_tck}]
+        Info: set_clock_groups -asynchronous -group {altera_reserved_tck}
+Info: Reading SDC File: 'DE2_115_Lab_Cordic.sdc'
+Warning: Ignored filter at DE2_115_Lab_Cordic.sdc(10): CLOCK2_50 could not be matched with a port
+Warning: Ignored create_clock at DE2_115_Lab_Cordic.sdc(10): Argument <targets> is an empty collection
+    Info: create_clock -period 20 [get_ports CLOCK2_50]
+Warning: Ignored filter at DE2_115_Lab_Cordic.sdc(11): CLOCK3_50 could not be matched with a port
+Warning: Ignored create_clock at DE2_115_Lab_Cordic.sdc(11): Argument <targets> is an empty collection
+    Info: create_clock -period 20 [get_ports CLOCK3_50]
+Info: Deriving PLL Clocks
+    Info: create_generated_clock -source {inst|altpll_component|auto_generated|pll1|inclk[0]} -duty_cycle 50.00 -name {inst|altpll_component|auto_generated|pll1|clk[0]} {inst|altpll_component|auto_generated|pll1|clk[0]}
+    Info: create_generated_clock -source {inst|altpll_component|auto_generated|pll1|inclk[0]} -multiply_by 4 -duty_cycle 50.00 -name {inst|altpll_component|auto_generated|pll1|clk[1]} {inst|altpll_component|auto_generated|pll1|clk[1]}
+Info: Clock uncertainty calculation is delayed until the next update_timing_netlist call
+Info: Reading SDC File: 'cpu_0.sdc'
+Info: The derive_clock_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.
+Info: Detected timing requirements -- optimizing circuit to achieve only the specified requirements
+Info: Found 4 clocks
+    Info:   Period   Clock Name
+    Info: ======== ============
+    Info:  100.000 altera_reserved_tck
+    Info:   20.000     CLOCK_50
+    Info:   20.000 inst|altpll_component|auto_generated|pll1|clk[0]
+    Info:    5.000 inst|altpll_component|auto_generated|pll1|clk[1]
+Info: Automatically promoted node altpll0:inst|altpll:altpll_component|altpll0_altpll:auto_generated|wire_pll1_clk[0] (placed in counter C0 of PLL_1)
+    Info: Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G3
+Info: Automatically promoted node inst3 (placed in counter C1 of PLL_1)
+    Info: Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G4
+Info: Automatically promoted node altera_internal_jtag~TCKUTAP 
+    Info: Automatically promoted destinations to use location or clock signal Global Clock
+Info: Automatically promoted node Lab_Cordic:inst17|Lab_Cordic_reset_clk_0_domain_synch_module:Lab_Cordic_reset_clk_0_domain_synch|data_out 
+    Info: Automatically promoted destinations to use location or clock signal Global Clock
+    Info: Following destination nodes may be non-global or may not use global or regional clocks
+        Info: Destination node Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|write~0
+        Info: Destination node Lab_Cordic:inst17|cordic_lab3_top_0_avalon_slave_0_arbitrator:the_cordic_lab3_top_0_avalon_slave_0|comb~0
+        Info: Destination node Lab_Cordic:inst17|cpu_0_data_master_arbitrator:the_cpu_0_data_master|cpu_0_data_master_waitrequest~0
+        Info: Destination node Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_debug:the_cpu_0_nios2_oci_debug|jtag_break~1
+        Info: Destination node Lab_Cordic:inst17|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_nios2_oci_debug:the_cpu_0_nios2_oci_debug|resetlatch~0
+        Info: Destination node Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|cordic_fifo:fifo_inst|always0~2
+        Info: Destination node Lab_Cordic:inst17|cordic_lab3_top_0:the_cordic_lab3_top_0|cordic_lab3_top:cordic_lab3_top_0|comb~2
+Info: Automatically promoted node altpll0:inst|altpll:altpll_component|altpll0_altpll:auto_generated|locked 
+    Info: Automatically promoted destinations to use location or clock signal Global Clock
+Info: Starting register packing
+Info: Finished register packing
+    Extra Info: Packed 2 registers into blocks of type EC
+    Extra Info: Packed 64 registers into blocks of type Embedded multiplier block
+    Extra Info: Created 32 register duplicates
+Info: Statistics of I/O pins that need to be placed that use the same VCCIO and VREF, before I/O pin placement
+    Info: Number of I/O pins in group: 9 (unused VREF, 3.3V VCCIO, 0 input, 9 output, 0 bidirectional)
+        Info: I/O standards used: 3.3-V LVTTL.
+Info: I/O bank details before I/O pin placement
+    Info: Statistics of I/O banks
+        Info: I/O bank number 1 does not use VREF pins and has undetermined VCCIO pins. 8 total pin(s) used --  52 pins available
+        Info: I/O bank number 2 does not use VREF pins and has undetermined VCCIO pins. 1 total pin(s) used --  62 pins available
+        Info: I/O bank number 3 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  73 pins available
+        Info: I/O bank number 4 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  71 pins available
+        Info: I/O bank number 5 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  65 pins available
+        Info: I/O bank number 6 does not use VREF pins and has undetermined VCCIO pins. 3 total pin(s) used --  55 pins available
+        Info: I/O bank number 7 does not use VREF pins and has 2.5V VCCIO pins. 8 total pin(s) used --  64 pins available
+        Info: I/O bank number 8 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  71 pins available
+Warning: PLL "altpll0:inst|altpll:altpll_component|altpll0_altpll:auto_generated|pll1" output port clk[1] feeds output pin "LEDR10~output" via non-dedicated routing -- jitter performance depends on switching rate of other design elements. Use PLL dedicated clock outputs to ensure jitter performance
+Warning: Ignored I/O standard assignments to the following nodes
+    Warning: Ignored I/O standard assignment to node "CLOCK2_50"
+    Warning: Ignored I/O standard assignment to node "CLOCK3_50"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[0]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[10]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[11]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[12]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[13]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[14]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[15]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[16]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[17]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[18]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[19]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[1]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[20]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[21]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[22]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[23]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[24]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[25]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[26]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[27]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[28]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[29]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[2]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[30]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[31]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[32]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[33]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[34]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[35]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[3]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[4]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[5]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[6]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[7]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[8]"
+    Warning: Ignored I/O standard assignment to node "GPIOGPIO[9]"
+    Warning: Ignored I/O standard assignment to node "KEY[2]"
+    Warning: Ignored I/O standard assignment to node "KEY[3]"
+    Warning: Ignored I/O standard assignment to node "LEDG[8]"
+    Warning: Ignored I/O standard assignment to node "LEDR[0]"
+    Warning: Ignored I/O standard assignment to node "LEDR[10]"
+    Warning: Ignored I/O standard assignment to node "LEDR[11]"
+    Warning: Ignored I/O standard assignment to node "LEDR[12]"
+    Warning: Ignored I/O standard assignment to node "LEDR[13]"
+    Warning: Ignored I/O standard assignment to node "LEDR[14]"
+    Warning: Ignored I/O standard assignment to node "LEDR[15]"
+    Warning: Ignored I/O standard assignment to node "LEDR[16]"
+    Warning: Ignored I/O standard assignment to node "LEDR[17]"
+    Warning: Ignored I/O standard assignment to node "LEDR[1]"
+    Warning: Ignored I/O standard assignment to node "LEDR[2]"
+    Warning: Ignored I/O standard assignment to node "LEDR[3]"
+    Warning: Ignored I/O standard assignment to node "LEDR[4]"
+    Warning: Ignored I/O standard assignment to node "LEDR[5]"
+    Warning: Ignored I/O standard assignment to node "LEDR[6]"
+    Warning: Ignored I/O standard assignment to node "LEDR[7]"
+    Warning: Ignored I/O standard assignment to node "LEDR[8]"
+    Warning: Ignored I/O standard assignment to node "LEDR[9]"
+Warning: Ignored locations or region assignments to the following nodes
+    Warning: Node "CLOCK2_50" is assigned to location or region, but does not exist in design
+    Warning: Node "CLOCK3_50" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[0]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[10]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[11]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[12]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[13]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[14]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[15]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[16]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[17]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[18]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[19]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[1]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[20]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[21]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[22]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[23]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[24]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[25]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[26]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[27]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[28]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[29]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[2]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[30]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[31]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[32]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[33]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[34]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[35]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[3]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[4]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[5]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[6]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[7]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[8]" is assigned to location or region, but does not exist in design
+    Warning: Node "GPIOGPIO[9]" is assigned to location or region, but does not exist in design
+    Warning: Node "KEY[2]" is assigned to location or region, but does not exist in design
+    Warning: Node "KEY[3]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDG[8]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[0]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[10]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[11]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[12]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[13]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[14]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[15]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[16]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[17]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[1]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[2]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[3]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[4]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[5]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[6]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[7]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[8]" is assigned to location or region, but does not exist in design
+    Warning: Node "LEDR[9]" is assigned to location or region, but does not exist in design
+Info: Fitter preparation operations ending: elapsed time is 00:00:03
+Info: Fitter placement preparation operations beginning
+Info: Fitter placement preparation operations ending: elapsed time is 00:00:00
+Info: Fitter placement operations beginning
+Info: Fitter placement was successful
+Info: Fitter placement operations ending: elapsed time is 00:00:02
+Info: Fitter routing operations beginning
+Info: Router estimated average interconnect usage is 1% of the available device resources
+    Info: Router estimated peak interconnect usage is 26% of the available device resources in the region that extends from location X58_Y37 to location X68_Y48
+Info: Fitter routing operations ending: elapsed time is 00:00:12
+Info: The Fitter performed an Auto Fit compilation.  Optimizations were skipped to reduce compilation time.
+    Info: Optimizations that may affect the design's routability were skipped
+    Info: Optimizations that may affect the design's timing were skipped
+Info: Started post-fitting delay annotation
+Info: Delay annotation completed successfully
+Warning: Found invalid Fitter assignments. See the Ignored Assignments panel in the Fitter Compilation Report for more information.
+Warning: 4 pins must meet Altera requirements for 3.3-, 3.0-, and 2.5-V interfaces. For more information, refer to AN 447: Interfacing Cyclone IV E Devices with 3.3/3.0/2.5-V LVTTL/LVCMOS I/O Systems.
+    Info: Pin LEDR10 uses I/O standard 3.3-V LVTTL at AC5
+    Info: Pin KEY[0] uses I/O standard 3.3-V LVTTL at M23
+    Info: Pin CLOCK_50 uses I/O standard 3.3-V LVTTL at Y2
+    Info: Pin KEY[1] uses I/O standard 3.3-V LVTTL at M21
+Info: Generated suppressed messages file C:/Users/Ivan/Desktop/Alekseev_VPK18/Lab_Cordic_Itog/DE2_115_Lab_Cordic/DE2_115_Lab_Cordic.fit.smsg
+Info: Quartus II Fitter was successful. 0 errors, 129 warnings
+    Info: Peak virtual memory: 625 megabytes
+    Info: Processing ended: Thu Dec 17 17:55:52 2026
+    Info: Elapsed time: 00:00:25
+    Info: Total CPU time (on all processors): 00:00:30
+Info: *******************************************************************
+Info: Running Quartus II Assembler
+    Info: Version 11.0 Build 208 07/03/2011 Service Pack 1 SJ Full Version
+    Info: Processing started: Thu Dec 17 17:55:53 2026
+Info: Command: quartus_asm --read_settings_files=off --write_settings_files=off DE2_115_Lab_Cordic -c DE2_115_Lab_Cordic
+Info: *******************************************************************
+Info: Running Quartus II TimeQuest Timing Analyzer
+    Info: Version 11.0 Build 208 07/03/2011 Service Pack 1 SJ Full Version
+    Info: Processing started: Thu Dec 17 17:55:53 2026
+Info: Command: quartus_sta DE2_115_Lab_Cordic -c DE2_115_Lab_Cordic
+Info: qsta_default_script.tcl version: #1
+Warning: Ignored assignments for entity "DE2_115_Lab_Cordic" -- entity does not exist in design
+    Warning: Assignment for entity set_global_assignment -name LL_ROOT_REGION ON -entity DE2_115_Lab_Cordic -section_id "Root Region" was ignored
+    Warning: Assignment for entity set_global_assignment -name LL_MEMBER_STATE LOCKED -entity DE2_115_Lab_Cordic -section_id "Root Region" was ignored
+Info: Parallel compilation is enabled and will use 12 of the 12 processors detected
+Info: High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info: Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info: Evaluating HDL-embedded SDC commands
+    Info: Entity altera_std_synchronizer
+        Info: set_false_path -to [get_keepers {*altera_std_synchronizer:*|din_s1}]
+    Info: Entity sld_hub
+        Info: create_clock -period 10MHz -name altera_reserved_tck [get_ports {altera_reserved_tck}]
+        Info: set_clock_groups -asynchronous -group {altera_reserved_tck}
+Info: Reading SDC File: 'DE2_115_Lab_Cordic.sdc'
+Warning: Ignored filter at DE2_115_Lab_Cordic.sdc(10): CLOCK2_50 could not be matched with a port
+Warning: Ignored create_clock at DE2_115_Lab_Cordic.sdc(10): Argument <targets> is an empty collection
+    Info: create_clock -period 20 [get_ports CLOCK2_50]
+Warning: Ignored filter at DE2_115_Lab_Cordic.sdc(11): CLOCK3_50 could not be matched with a port
+Warning: Ignored create_clock at DE2_115_Lab_Cordic.sdc(11): Argument <targets> is an empty collection
+    Info: create_clock -period 20 [get_ports CLOCK3_50]
+Info: Deriving PLL Clocks
+    Info: create_generated_clock -source {inst|altpll_component|auto_generated|pll1|inclk[0]} -duty_cycle 50.00 -name {inst|altpll_component|auto_generated|pll1|clk[0]} {inst|altpll_component|auto_generated|pll1|clk[0]}
+    Info: create_generated_clock -source {inst|altpll_component|auto_generated|pll1|inclk[0]} -multiply_by 4 -duty_cycle 50.00 -name {inst|altpll_component|auto_generated|pll1|clk[1]} {inst|altpll_component|auto_generated|pll1|clk[1]}
+Info: Clock uncertainty calculation is delayed until the next update_timing_netlist call
+Info: Reading SDC File: 'cpu_0.sdc'
+Info: Deriving Clock Uncertainty
+    Info: set_clock_uncertainty -rise_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -rise_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -setup 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -fall_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -setup 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -rise_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -setup 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -fall_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -setup 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -rise_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -hold 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -fall_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -hold 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -rise_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -hold 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -fall_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -hold 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {altera_reserved_tck}] -rise_to [get_clocks {altera_reserved_tck}] -setup 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {altera_reserved_tck}] -fall_to [get_clocks {altera_reserved_tck}] -setup 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {altera_reserved_tck}] -rise_to [get_clocks {altera_reserved_tck}] -setup 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {altera_reserved_tck}] -fall_to [get_clocks {altera_reserved_tck}] -setup 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {altera_reserved_tck}] -rise_to [get_clocks {altera_reserved_tck}] -hold 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {altera_reserved_tck}] -fall_to [get_clocks {altera_reserved_tck}] -hold 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {altera_reserved_tck}] -rise_to [get_clocks {altera_reserved_tck}] -hold 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {altera_reserved_tck}] -fall_to [get_clocks {altera_reserved_tck}] -hold 0.020
+Info: Analyzing Slow 1200mV 85C Model
+Info: Worst-case setup slack is 6.117
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     6.117         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info:    45.476         0.000 altera_reserved_tck 
+Info: Worst-case hold slack is 0.291
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.291         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info:     0.403         0.000 altera_reserved_tck 
+Info: Worst-case recovery slack is 3.675
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     3.675         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info:    48.381         0.000 altera_reserved_tck 
+Info: Worst-case removal slack is 1.003
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     1.003         0.000 altera_reserved_tck 
+    Info:     2.972         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+Info: Worst-case minimum pulse width slack is 9.618
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     9.618         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info:     9.819         0.000 CLOCK_50 
+    Info:    49.549         0.000 altera_reserved_tck 
+Info: Report Metastability: Found 4 synchronizer chains.
+    Info: Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
+
+    Info: Number of Synchronizer Chains Found: 4
+    Info: Shortest Synchronizer Chain: 2 Registers
+    Info: Fraction of Chains for which MTBFs Could Not be Calculated: 0.000
+    Info: Worst Case Available Settling Time: 37.919 ns
+    Info: 
+    Info: Typical MTBF values are calculated based on the nominal silicon characteristics, at nominal operating conditions.
+    Info:   - Under typical conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 10.8
+Info: Analyzing Slow 1200mV 0C Model
+Info: Started post-fitting delay annotation
+Info: Delay annotation completed successfully
+Info: Writing out detailed assembly data for power analysis
+Info: Deriving Clock Uncertainty
+    Info: set_clock_uncertainty -rise_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -rise_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -setup 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -fall_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -setup 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -rise_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -setup 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -fall_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -setup 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -rise_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -hold 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -fall_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -hold 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -rise_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -hold 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -fall_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -hold 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {altera_reserved_tck}] -rise_to [get_clocks {altera_reserved_tck}] -setup 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {altera_reserved_tck}] -fall_to [get_clocks {altera_reserved_tck}] -setup 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {altera_reserved_tck}] -rise_to [get_clocks {altera_reserved_tck}] -setup 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {altera_reserved_tck}] -fall_to [get_clocks {altera_reserved_tck}] -setup 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {altera_reserved_tck}] -rise_to [get_clocks {altera_reserved_tck}] -hold 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {altera_reserved_tck}] -fall_to [get_clocks {altera_reserved_tck}] -hold 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {altera_reserved_tck}] -rise_to [get_clocks {altera_reserved_tck}] -hold 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {altera_reserved_tck}] -fall_to [get_clocks {altera_reserved_tck}] -hold 0.020
+Info: Assembler is generating device programming files
+Info: Worst-case setup slack is 6.419
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     6.419         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info:    45.971         0.000 altera_reserved_tck 
+Info: Worst-case hold slack is 0.296
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.296         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info:     0.353         0.000 altera_reserved_tck 
+Info: Worst-case recovery slack is 4.208
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     4.208         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info:    48.638         0.000 altera_reserved_tck 
+Info: Worst-case removal slack is 0.908
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.908         0.000 altera_reserved_tck 
+    Info:     2.653         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+Info: Worst-case minimum pulse width slack is 9.636
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     9.636         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info:     9.799         0.000 CLOCK_50 
+    Info:    49.478         0.000 altera_reserved_tck 
+Info: Report Metastability: Found 4 synchronizer chains.
+    Info: Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
+
+    Info: Number of Synchronizer Chains Found: 4
+    Info: Shortest Synchronizer Chain: 2 Registers
+    Info: Fraction of Chains for which MTBFs Could Not be Calculated: 0.000
+    Info: Worst Case Available Settling Time: 38.125 ns
+    Info: 
+    Info: Typical MTBF values are calculated based on the nominal silicon characteristics, at nominal operating conditions.
+    Info:   - Under typical conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 10.8
+Info: Analyzing Fast 1200mV 0C Model
+Info: Started post-fitting delay annotation
+Info: Delay annotation completed successfully
+Info: Quartus II Assembler was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 508 megabytes
+    Info: Processing ended: Thu Dec 17 17:55:56 2026
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:04
+Info: Deriving Clock Uncertainty
+    Info: set_clock_uncertainty -rise_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -rise_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -setup 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -fall_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -setup 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -rise_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -setup 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -fall_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -setup 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -rise_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -hold 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -fall_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -hold 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -rise_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -hold 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -fall_to [get_clocks {inst|altpll_component|auto_generated|pll1|clk[0]}] -hold 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {altera_reserved_tck}] -rise_to [get_clocks {altera_reserved_tck}] -setup 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {altera_reserved_tck}] -fall_to [get_clocks {altera_reserved_tck}] -setup 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {altera_reserved_tck}] -rise_to [get_clocks {altera_reserved_tck}] -setup 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {altera_reserved_tck}] -fall_to [get_clocks {altera_reserved_tck}] -setup 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {altera_reserved_tck}] -rise_to [get_clocks {altera_reserved_tck}] -hold 0.020
+    Info: set_clock_uncertainty -rise_from [get_clocks {altera_reserved_tck}] -fall_to [get_clocks {altera_reserved_tck}] -hold 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {altera_reserved_tck}] -rise_to [get_clocks {altera_reserved_tck}] -hold 0.020
+    Info: set_clock_uncertainty -fall_from [get_clocks {altera_reserved_tck}] -fall_to [get_clocks {altera_reserved_tck}] -hold 0.020
+Info: Worst-case setup slack is 8.039
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     8.039         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info:    48.143         0.000 altera_reserved_tck 
+Info: Worst-case hold slack is 0.107
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.107         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info:     0.180         0.000 altera_reserved_tck 
+Info: Worst-case recovery slack is 6.553
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     6.553         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info:    49.544         0.000 altera_reserved_tck 
+Info: Worst-case removal slack is 0.490
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     0.490         0.000 altera_reserved_tck 
+    Info:     1.398         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+Info: Worst-case minimum pulse width slack is 9.400
+    Info:     Slack End Point TNS Clock 
+    Info: ========= ============= =====================
+    Info:     9.400         0.000 CLOCK_50 
+    Info:     9.751         0.000 inst|altpll_component|auto_generated|pll1|clk[0] 
+    Info:    49.301         0.000 altera_reserved_tck 
+Info: Report Metastability: Found 4 synchronizer chains.
+    Info: Typical MTBF of Design is 1e+09 years or 3.15e+16 seconds.
+
+    Info: Number of Synchronizer Chains Found: 4
+    Info: Shortest Synchronizer Chain: 2 Registers
+    Info: Fraction of Chains for which MTBFs Could Not be Calculated: 0.000
+    Info: Worst Case Available Settling Time: 38.993 ns
+    Info: 
+    Info: Typical MTBF values are calculated based on the nominal silicon characteristics, at nominal operating conditions.
+    Info:   - Under typical conditions, an increase of 100ps in available settling time will increase MTBF values by a factor of 10.8
+Info: Design is not fully constrained for setup requirements
+Info: Design is not fully constrained for hold requirements
+Info: Quartus II TimeQuest Timing Analyzer was successful. 0 errors, 7 warnings
+    Info: Peak virtual memory: 390 megabytes
+    Info: Processing ended: Thu Dec 17 17:55:57 2026
+    Info: Elapsed time: 00:00:04
+    Info: Total CPU time (on all processors): 00:00:06
+Warning: Skipped module PowerPlay Power Analyzer due to the assignment FLOW_ENABLE_POWER_ANALYZER
+Info: Quartus II Full Compilation was successful. 0 errors, 206 warnings
+Info: Evaluation of Tcl script c:/altera/11.0sp1/quartus/common/tcl/internal/qsh_flow.tcl was successful
+Info: Quartus II Shell was successful. 0 errors, 206 warnings
+    Info: Peak virtual memory: 153 megabytes
+    Info: Processing ended: Thu Dec 17 17:55:58 2026
+    Info: Elapsed time: 00:00:44
+    Info: Total CPU time (on all processors): 00:00:01

@@ -1,0 +1,4 @@
+addrmap cordic_regs {
+  name = "CORDIC Avalon-MM register map";
+  cordic_regfile csr @ 0x0;
+};

@@ -1,0 +1,25 @@
+# clk_0
+# cpu_0
+set_global_assignment -name SDC_FILE [file join $::quartus(qip_path) cpu_0.sdc]
+set_global_assignment -name SOURCE_FILE [file join $::quartus(qip_path) cpu_0.ocp]
+# onchip_memory2_0
+# sysid_0
+# Led
+# sw
+# timer_0
+# cordic_lab3_top_0
+set_global_assignment -name TCL_FILE [file join $::quartus(qip_path) code/cordic_lab3_top_hw.tcl]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) code/cordic_lab3_top.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) code/avalon_mm_intf.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) code/cordic_fifo.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) code/cordic_pipeline.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) code/reg_pkg.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) code/cordic_regs.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) code/wrapper.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) code/cordic_control.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) code/cordic_iteration.sv]
+set_global_assignment -name SYSTEMVERILOG_FILE [file join $::quartus(qip_path) code/cordic_ram.sv]
+set_global_assignment -name VERILOG_FILE [file join $::quartus(qip_path) cordic_lab3_top_0.v]
+# null
+set_global_assignment -name SOPC_BUILDER_SIGNATURE_ID 60CF84ACB58D000001A26ABB9D1C 
+ 

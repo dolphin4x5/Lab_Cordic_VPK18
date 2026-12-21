@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preferences>
+ <debug showDebugMenu="0" />
+ <systemtable filter="Default">
+  <columns>
+   <opcodeName visible="0" />
+   <connections preferredWidth="47" />
+   <irq preferredWidth="34" />
+   <export visible="0" />
+  </columns>
+ </systemtable>
+ <clocktable>
+  <columns>
+   <clockname preferredWidth="251" />
+   <clocksource preferredWidth="251" />
+   <frequency preferredWidth="232" />
+  </columns>
+ </clocktable>
+ <window width="1228" height="745" x="69" y="108" />
+ <library
+   expandedCategories="Library/Peripherals,Project,Library,Library/Peripherals/Microcontroller Peripherals" />
+</preferences>

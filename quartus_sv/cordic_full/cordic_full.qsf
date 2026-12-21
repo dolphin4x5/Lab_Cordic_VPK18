@@ -1,0 +1,29 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE115F29C7
+set_global_assignment -name TOP_LEVEL_ENTITY cordic_lab3_top
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION "11.0 SP1"
+set_global_assignment -name LAST_QUARTUS_VERSION "11.0 SP1"
+set_global_assignment -name SYSTEMVERILOG_FILE ../../Lab_Cordic_Itog/code/avalon_mm_intf.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../Lab_Cordic_Itog/code/reg_pkg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../Lab_Cordic_Itog/code/cordic_regs.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../Lab_Cordic_Itog/code/wrapper.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../Lab_Cordic_Itog/code/cordic_iteration.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../Lab_Cordic_Itog/code/cordic_pipeline.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../Lab_Cordic_Itog/code/cordic_ram.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../Lab_Cordic_Itog/code/cordic_fifo.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../Lab_Cordic_Itog/code/cordic_control.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../Lab_Cordic_Itog/code/cordic_lab3_top.sv
+set_global_assignment -name SDC_FILE cordic_full.sdc
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "3.3-V LVTTL"
+set_location_assignment PIN_Y2 -to i_clk
+set_instance_assignment -name VIRTUAL_PIN ON -to i_rst
+set_instance_assignment -name VIRTUAL_PIN ON -to i_avalon_read
+set_instance_assignment -name VIRTUAL_PIN ON -to i_avalon_write
+set_instance_assignment -name VIRTUAL_PIN ON -to i_avalon_address[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to i_avalon_writedata[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to i_avalon_byteenable[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to o_avalon_waitrequest
+set_instance_assignment -name VIRTUAL_PIN ON -to o_avalon_readdatavalid
+set_instance_assignment -name VIRTUAL_PIN ON -to o_avalon_writeresponsevalid
+set_instance_assignment -name VIRTUAL_PIN ON -to o_avalon_readdata[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to o_avalon_response[*]

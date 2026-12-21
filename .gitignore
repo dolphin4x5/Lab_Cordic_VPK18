@@ -10,3 +10,5 @@ __pycache__/
 *.sof
 *.wlf
 transcript
+.launcher_data/
+.metadata/

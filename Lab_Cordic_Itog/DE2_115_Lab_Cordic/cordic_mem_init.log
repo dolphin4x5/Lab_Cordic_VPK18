@@ -1,0 +1,16 @@
+]2;Altera Nios II EDS 11.0sp1 [gcc4]make: Entering directory `C:/Users/Ivan/Desktop/Alekseev_VPK18/Lab_Cordic_Itog/DE2_115_Lab_Cordic/software/Lab_ITOG_VPK18'
+Info: Building ../Lab_ITOG_VPK18_bsp/
+c:/altera/11.0sp1/nios2eds/bin/gnu/H-i686-mingw32/bin/make --no-print-directory -C ../Lab_ITOG_VPK18_bsp/
+[BSP build complete]
+Post-processing to create mem_init/onchip_memory2_0.hex...
+elf2hex Lab_ITOG_VPK18.elf 0x00008000 0x0000ffff --width=32 \
+		--little-endian-mem --create-lanes=0  mem_init/onchip_memory2_0.hex
+Post-processing to create mem_init/hdl_sim/onchip_memory2_0.dat...
+elf2dat --infile=Lab_ITOG_VPK18.elf --outfile=mem_init/hdl_sim/onchip_memory2_0.dat \
+		--base=0x00008000 --end=0x0000ffff --width=32 \
+		--little-endian-mem --create-lanes=0 
+Post-processing to create mem_init/hdl_sim/onchip_memory2_0.sym...
+nios2-elf-nm -n Lab_ITOG_VPK18.elf > mem_init/hdl_sim/onchip_memory2_0.sym
+Post-processing to create mem_init/meminit.spd...
+Post-processing to create mem_init/meminit.qip...
+make: Leaving directory `C:/Users/Ivan/Desktop/Alekseev_VPK18/Lab_Cordic_Itog/DE2_115_Lab_Cordic/software/Lab_ITOG_VPK18'
